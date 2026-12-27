@@ -1,0 +1,1981 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>
+      ShareFlow – File Sharing App for Windows, Mac & Android | SanchitBuilds
+    </title>
+
+    <meta
+      name="description"
+      content="Discover ShareFlow by SanchitBuilds.com, a local-network file sharing application for transferring files between computers and mobile devices. Explore Windows and macOS downloads."
+    />
+
+    <meta
+      name="keywords"
+      content="ShareFlow, ShareFlow app, ShareFlow download, SanchitBuilds, Sanchit Builds, Sanchit Phapale, SanchitBuilds.com, Windows file sharing, Mac file sharing, PC to Android file transfer, local network file sharing"
+    />
+
+    <meta name="author" content="Sanchit Phapale" />
+    <meta name="application-name" content="ShareFlow" />
+    <meta name="theme-color" content="#101820" />
+    <meta name="color-scheme" content="dark light" />
+
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+
+    <!-- Replace with your actual deployed website URL -->
+    <!-- <link rel="canonical" href="https://YOUR-DOMAIN.com/"> -->
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SanchitBuilds.com" />
+    <meta property="og:title" content="ShareFlow – File Sharing Made Simple" />
+    <meta
+      property="og:description"
+      content="Meet ShareFlow, a file sharing application developed by Sanchit Phapale under SanchitBuilds.com."
+    />
+    <meta
+      property="og:image"
+      content="https://YOUR-DOMAIN.com/shareflow-social.png"
+    />
+    <meta property="og:url" content="https://YOUR-DOMAIN.com/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ShareFlow by SanchitBuilds.com" />
+    <meta
+      name="twitter:description"
+      content="A practical file sharing application by Sanchit Phapale."
+    />
+    <meta
+      name="twitter:image"
+      content="https://YOUR-DOMAIN.com/shareflow-social.png"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101820'/%3E%3Cpath d='M19 22h18l-6-6m6 6-6 6M45 42H27l6 6m-6-6 6-6' fill='none' stroke='%2366D9B0' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data: Software -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ShareFlow",
+        "description": "A local-network file sharing application developed by Sanchit Phapale under SanchitBuilds.com.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 11, macOS",
+        "author": {
+          "@type": "Person",
+          "name": "Sanchit Phapale",
+          "url": "https://sanchitbuilds-com.onrender.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "SanchitBuilds.com",
+          "url": "https://sanchitbuilds-com.onrender.com/"
+        },
+        "downloadUrl": "https://github.com/SanchitPhapale/shareflow/releases/latest",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <!-- Structured data: Developer -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sanchit Phapale",
+        "url": "https://sanchitbuilds-com.onrender.com/",
+        "jobTitle": "Web Developer",
+        "brand": {
+          "@type": "Brand",
+          "name": "SanchitBuilds.com"
+        },
+        "knowsAbout": [
+          "Web Development",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Node.js",
+          "Software Development",
+          "Application Development"
+        ]
+      }
+    </script>
+
+    <!-- Structured data: FAQ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is ShareFlow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ShareFlow is a file sharing application developed by Sanchit Phapale under SanchitBuilds.com. It is designed for transferring files over a local network."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ShareFlow use cloud storage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ShareFlow is designed for local-network transfers. Files transferred through the local session are not uploaded to a ShareFlow cloud storage service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who developed ShareFlow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ShareFlow was developed by Sanchit Phapale and is published under SanchitBuilds.com."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #101820;
+        --bg-soft: #141f29;
+        --surface: #18242f;
+        --surface-hover: #1d2b37;
+        --text: #f2f5f7;
+        --muted: #9baab6;
+        --accent: #66d9b0;
+        --accent-dark: #40b994;
+        --border: rgba(255, 255, 255, 0.09);
+        --white: #ffffff;
+        --radius: 14px;
+        --container: 1160px;
+        --font: "DM Sans", sans-serif;
+        --heading: "Manrope", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 90px;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font);
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font: inherit;
+      }
+
+      svg {
+        display: block;
+      }
+
+      .container {
+        width: min(var(--container), calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .section {
+        padding: 105px 0;
+      }
+
+      .section-label {
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 15px;
+      }
+
+      .section-heading {
+        font-family: var(--heading);
+        font-size: clamp(30px, 4vw, 43px);
+        font-weight: 800;
+        letter-spacing: -1.6px;
+        line-height: 1.2;
+        margin-bottom: 17px;
+      }
+
+      .section-description {
+        color: var(--muted);
+        max-width: 600px;
+        font-size: 15px;
+      }
+
+      /* NAVIGATION */
+
+      .navbar {
+        height: 76px;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(16, 24, 32, 0.92);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-inner {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        font-family: var(--heading);
+        font-size: 19px;
+        font-weight: 800;
+        letter-spacing: -0.6px;
+      }
+
+      .brand-icon {
+        width: 39px;
+        height: 39px;
+        background: var(--accent);
+        color: #10241f;
+        border-radius: 11px;
+        display: grid;
+        place-items: center;
+      }
+
+      .brand-icon svg {
+        width: 23px;
+        height: 23px;
+      }
+
+      .brand span span {
+        color: var(--accent);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 34px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        transition: color 0.2s;
+      }
+
+      .nav-links a:hover {
+        color: var(--accent);
+      }
+
+      .nav-download {
+        background: var(--accent);
+        color: #10241f !important;
+        padding: 10px 17px;
+        border-radius: 7px;
+        font-weight: 800 !important;
+      }
+
+      .menu-toggle {
+        display: none;
+        border: 0;
+        background: transparent;
+        color: white;
+        cursor: pointer;
+      }
+
+      /* HERO */
+
+      .hero {
+        padding: 100px 0 110px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        align-items: center;
+        gap: 70px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        padding: 7px 13px;
+        border-radius: 30px;
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 24px;
+      }
+
+      .eyebrow-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+
+      .hero h1 {
+        font-family: var(--heading);
+        font-size: clamp(43px, 6vw, 70px);
+        line-height: 1.12;
+        letter-spacing: -3.3px;
+        font-weight: 800;
+        margin-bottom: 24px;
+      }
+
+      .hero h1 span {
+        color: var(--accent);
+      }
+
+      .hero-text {
+        color: var(--muted);
+        max-width: 490px;
+        font-size: 16px;
+        line-height: 1.85;
+        margin-bottom: 32px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn {
+        min-height: 48px;
+        padding: 12px 21px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 800;
+        transition:
+          transform 0.2s,
+          background 0.2s;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        color: #10241f;
+      }
+
+      .btn-primary:hover {
+        background: #84e5c4;
+      }
+
+      .btn-outline {
+        border: 1px solid var(--border);
+        color: var(--text);
+        background: transparent;
+      }
+
+      .btn-outline:hover {
+        background: var(--surface);
+      }
+
+      .hero-note {
+        margin-top: 20px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      /* PRODUCT VISUAL */
+
+      .product-visual {
+        position: relative;
+        min-height: 410px;
+        display: grid;
+        place-items: center;
+      }
+
+      .visual-glow {
+        position: absolute;
+        width: 330px;
+        height: 330px;
+        background: rgba(102, 217, 176, 0.09);
+        filter: blur(75px);
+        border-radius: 50%;
+      }
+
+      .transfer-card {
+        width: min(100%, 440px);
+        background: #17242e;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 17px;
+        padding: 25px;
+        position: relative;
+        z-index: 1;
+        box-shadow: 0 30px 90px rgba(0, 0, 0, 0.27);
+      }
+
+      .card-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 17px;
+        margin-bottom: 23px;
+      }
+
+      .card-title {
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      .live-status {
+        color: var(--accent);
+        font-size: 10px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .live-status i {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+
+      .device-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.035);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+
+      .device {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+      }
+
+      .device-icon {
+        width: 42px;
+        height: 42px;
+        display: grid;
+        place-items: center;
+        border-radius: 9px;
+        background: #253641;
+        color: var(--accent);
+      }
+
+      .device-icon svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      .device strong {
+        display: block;
+        font-size: 12px;
+      }
+
+      .device small {
+        color: var(--muted);
+        font-size: 10px;
+      }
+
+      .transfer-arrow {
+        text-align: center;
+        padding: 16px;
+        color: var(--accent);
+        font-size: 24px;
+      }
+
+      .file-row {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .file-icon {
+        width: 38px;
+        height: 38px;
+        background: #273a43;
+        color: var(--accent);
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+      }
+
+      .file-info {
+        flex: 1;
+      }
+
+      .file-info strong {
+        display: block;
+        font-size: 11px;
+      }
+
+      .file-info small {
+        color: var(--muted);
+        font-size: 10px;
+      }
+
+      .file-check {
+        color: var(--accent);
+        font-size: 17px;
+      }
+
+      .card-bottom {
+        padding-top: 17px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: var(--muted);
+        font-size: 10px;
+      }
+
+      /* TRUST STRIP */
+
+      .trust-strip {
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        padding: 25px 0;
+        background: var(--bg-soft);
+      }
+
+      .trust-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .trust-item svg {
+        width: 19px;
+        height: 19px;
+        color: var(--accent);
+      }
+
+      /* FEATURES */
+
+      .features {
+        background: var(--bg);
+      }
+
+      .section-intro {
+        margin-bottom: 45px;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .feature-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 27px;
+        border-radius: var(--radius);
+        transition:
+          border-color 0.2s,
+          transform 0.2s;
+      }
+
+      .feature-card:hover {
+        border-color: rgba(102, 217, 176, 0.45);
+        transform: translateY(-4px);
+      }
+
+      .feature-icon {
+        width: 45px;
+        height: 45px;
+        background: rgba(102, 217, 176, 0.1);
+        color: var(--accent);
+        display: grid;
+        place-items: center;
+        border-radius: 11px;
+        margin-bottom: 22px;
+      }
+
+      .feature-icon svg {
+        width: 23px;
+        height: 23px;
+      }
+
+      .feature-card h3 {
+        font-family: var(--heading);
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+
+      .feature-card p {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.8;
+      }
+
+      /* HOW IT WORKS */
+
+      .how {
+        background: var(--bg-soft);
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+        margin-top: 48px;
+      }
+
+      .step {
+        position: relative;
+        padding-top: 23px;
+        border-top: 1px solid var(--border);
+      }
+
+      .step-number {
+        color: var(--accent);
+        font-family: var(--heading);
+        font-weight: 800;
+        font-size: 13px;
+        margin-bottom: 17px;
+      }
+
+      .step h3 {
+        font-family: var(--heading);
+        font-size: 17px;
+        margin-bottom: 10px;
+      }
+
+      .step p {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      /* DOWNLOADS */
+
+      .downloads {
+        background: var(--bg);
+      }
+
+      .download-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 42px;
+      }
+
+      .download-card {
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 26px;
+        background: var(--surface);
+        display: flex;
+        flex-direction: column;
+        min-height: 270px;
+      }
+
+      .download-card.recommended {
+        border-color: rgba(102, 217, 176, 0.5);
+      }
+
+      .platform-icon {
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 11px;
+        margin-bottom: 22px;
+      }
+
+      .platform-icon svg {
+        width: 26px;
+        height: 26px;
+      }
+
+      .download-card h3 {
+        font-family: var(--heading);
+        font-size: 17px;
+        margin-bottom: 5px;
+      }
+
+      .download-card .platform-desc {
+        color: var(--muted);
+        font-size: 12px;
+        margin-bottom: 20px;
+      }
+
+      .download-card .btn {
+        width: 100%;
+        margin-top: auto;
+      }
+
+      .download-meta {
+        margin-top: 12px;
+        color: var(--muted);
+        font-size: 10px;
+        text-align: center;
+      }
+
+      .download-help {
+        margin-top: 30px;
+        padding: 20px 23px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: var(--bg-soft);
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .download-help strong {
+        color: var(--text);
+      }
+
+      /* PRIVACY */
+
+      .privacy {
+        background: var(--bg-soft);
+      }
+
+      .privacy-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 70px;
+      }
+
+      .privacy-box {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        padding: 32px;
+      }
+
+      .privacy-point {
+        display: flex;
+        align-items: flex-start;
+        gap: 13px;
+        margin-bottom: 24px;
+      }
+
+      .privacy-point:last-child {
+        margin-bottom: 0;
+      }
+
+      .privacy-point svg {
+        width: 21px;
+        height: 21px;
+        flex-shrink: 0;
+        color: var(--accent);
+      }
+
+      .privacy-point strong {
+        font-size: 13px;
+        display: block;
+        margin-bottom: 3px;
+      }
+
+      .privacy-point p {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      /* CREATOR */
+
+      .creator {
+        background: var(--bg);
+      }
+
+      .creator-card {
+        display: grid;
+        grid-template-columns: 110px 1fr;
+        align-items: center;
+        gap: 28px;
+        padding: 35px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        border-radius: 15px;
+        margin-top: 38px;
+      }
+
+      .creator-avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 18px;
+        background: #263b3b;
+        border: 1px solid rgba(102, 217, 176, 0.35);
+        display: grid;
+        place-items: center;
+        color: var(--accent);
+        font-family: var(--heading);
+        font-size: 32px;
+        font-weight: 800;
+      }
+
+      .creator-card h3 {
+        font-family: var(--heading);
+        font-size: 23px;
+        margin-bottom: 3px;
+      }
+
+      .creator-role {
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      .creator-card p {
+        color: var(--muted);
+        font-size: 13px;
+        max-width: 680px;
+        margin-bottom: 15px;
+      }
+
+      .creator-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      /* FAQ */
+
+      .faq {
+        background: var(--bg-soft);
+      }
+
+      .faq-list {
+        margin-top: 35px;
+        max-width: 820px;
+      }
+
+      .faq-item {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .faq-question {
+        width: 100%;
+        border: 0;
+        padding: 21px 0;
+        background: transparent;
+        color: var(--text);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .faq-question span:last-child {
+        color: var(--accent);
+        font-size: 21px;
+      }
+
+      .faq-answer {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.9;
+        padding: 0 30px 20px 0;
+        display: none;
+      }
+
+      .faq-item.active .faq-answer {
+        display: block;
+      }
+
+      /* FOOTER */
+
+      .footer {
+        background: #0c131a;
+        border-top: 1px solid var(--border);
+        padding: 55px 0 25px;
+      }
+
+      .footer-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        flex-wrap: wrap;
+        padding-bottom: 40px;
+      }
+
+      .footer-brand {
+        max-width: 330px;
+      }
+
+      .footer-brand p {
+        margin-top: 15px;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.8;
+      }
+
+      .footer-column h4 {
+        font-family: var(--heading);
+        font-size: 12px;
+        margin-bottom: 15px;
+      }
+
+      .footer-column a {
+        display: block;
+        color: var(--muted);
+        font-size: 12px;
+        margin-bottom: 9px;
+        transition: color 0.2s;
+      }
+
+      .footer-column a:hover {
+        color: var(--accent);
+      }
+
+      .footer-bottom {
+        padding-top: 22px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .footer-bottom a {
+        color: var(--accent);
+      }
+
+      /* RESPONSIVE */
+
+      @media (max-width: 900px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .hero {
+          padding-top: 75px;
+        }
+
+        .product-visual {
+          min-height: 350px;
+        }
+
+        .feature-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .privacy-content {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+      }
+
+      @media (max-width: 650px) {
+        .container {
+          width: min(100% - 32px, var(--container));
+        }
+
+        .section {
+          padding: 75px 0;
+        }
+
+        .menu-toggle {
+          display: block;
+        }
+
+        .menu-toggle svg {
+          width: 25px;
+          height: 25px;
+          margin-left:130px;
+        }
+
+        .nav-links {
+          position: absolute;
+          top: 76px;
+          left: 0;
+          right: 0;
+          display: none;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          background: #131f29;
+          border-bottom: 1px solid var(--border);
+          padding: 12px 20px 20px;
+        }
+
+        .nav-links.open {
+          display: flex;
+        }
+
+        .nav-links a {
+          display: block;
+          padding: 12px;
+        }
+
+        .nav-download {
+          text-align: center;
+          margin-top: 8px;
+        }
+
+        .hero {
+          padding: 65px 0 75px;
+        }
+
+        .hero h1 {
+          letter-spacing: -2px;
+        }
+
+        .hero-text {
+          font-size: 14px;
+        }
+
+        .product-visual {
+          min-height: 300px;
+        }
+
+        .transfer-card {
+          padding: 17px;
+        }
+
+        .trust-inner {
+          justify-content: flex-start;
+        }
+
+        .feature-grid,
+        .steps,
+        .download-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .creator-card {
+          grid-template-columns: 1fr;
+          padding: 25px;
+        }
+
+        .creator-avatar {
+          width: 78px;
+          height: 78px;
+        }
+
+        .footer-top {
+          flex-direction: column;
+          gap: 30px;
+        }
+
+        .footer-bottom {
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="brand" aria-label="ShareFlow home">
+          <span class="brand-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 7h15l-4-4m4 4-4 4" />
+              <path d="M20 17H5l4 4m-4-4 4-4" />
+            </svg>
+          </span>
+          <span>Share<span>Flow</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#downloads">Downloads</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#downloads" class="nav-download">Get ShareFlow</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              A file sharing project by SanchitBuilds.com
+            </div>
+
+            <h1>
+              Your files.<br />
+              Your devices.<br />
+              <span>One connection.</span>
+            </h1>
+
+            <p class="hero-text">
+              ShareFlow makes transferring files between computers and mobile
+              devices straightforward. Connect over your local network, scan a
+              QR code and start sharing.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#downloads" class="btn btn-primary">
+                Download ShareFlow
+                <span>→</span>
+              </a>
+
+              <a href="#how-it-works" class="btn btn-outline">
+                Explore how it works
+              </a>
+            </div>
+
+            <p class="hero-note">
+              Developed by Sanchit Phapale · SanchitBuilds.com
+            </p>
+          </div>
+
+          <!-- PRODUCT ILLUSTRATION -->
+          <div class="product-visual">
+            <div class="visual-glow"></div>
+
+            <div class="transfer-card">
+              <div class="card-top">
+                <span class="card-title">ShareFlow · Transfer</span>
+                <span class="live-status"><i></i> Connection example</span>
+              </div>
+
+              <div class="device-row">
+                <div class="device">
+                  <div class="device-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    >
+                      <rect x="3" y="3" width="18" height="14" rx="2" />
+                      <path d="M8 21h8m-4-4v4" />
+                    </svg>
+                  </div>
+                  <div>
+                    <strong>Windows PC</strong>
+                    <small>Desktop device</small>
+                  </div>
+                </div>
+                <span style="color: #66d9b0; font-size: 11px">Connected</span>
+              </div>
+
+              <div class="transfer-arrow">↕</div>
+
+              <div class="device-row">
+                <div class="device">
+                  <div class="device-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    >
+                      <rect x="6" y="2" width="12" height="20" rx="2" />
+                      <path d="M10 18h4" />
+                    </svg>
+                  </div>
+                  <div>
+                    <strong>Mobile device</strong>
+                    <small>Browser connection</small>
+                  </div>
+                </div>
+                <span style="color: #66d9b0; font-size: 11px">Connected</span>
+              </div>
+
+              <div class="file-row">
+                <div class="file-icon">▧</div>
+                <div class="file-info">
+                  <strong>Project-files.zip</strong>
+                  <small>Example transfer</small>
+                </div>
+                <span class="file-check">✓</span>
+              </div>
+
+              <div class="file-row" style="border: 0">
+                <div class="file-icon">▧</div>
+                <div class="file-info">
+                  <strong>Documents.pdf</strong>
+                  <small>Example transfer</small>
+                </div>
+                <span class="file-check">✓</span>
+              </div>
+
+              <div class="card-bottom">
+                <span>Local network concept</span>
+                <span>ShareFlow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INFORMATION STRIP -->
+      <section class="trust-strip">
+        <div class="container trust-inner">
+          <div class="trust-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z" />
+            </svg>
+            Local-network transfers
+          </div>
+
+          <div class="trust-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <path d="M8 12h8m-4-4v8" />
+            </svg>
+            File and folder sharing
+          </div>
+
+          <div class="trust-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <path d="M7 12l3 3 7-7" />
+            </svg>
+            QR-based connection
+          </div>
+
+          <div class="trust-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            Temporary sessions
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="section features" id="features">
+        <div class="container">
+          <div class="section-intro">
+            <p class="section-label">Product features</p>
+            <h2 class="section-heading">Made for everyday file transfers.</h2>
+            <p class="section-description">
+              ShareFlow focuses on a simple workflow: connect your devices,
+              select your files and transfer them over your local network.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path d="M3 7h18M5 7l2 14h10l2-14M9 7V4h6v3" />
+                </svg>
+              </div>
+              <h3>File and folder sharing</h3>
+              <p>
+                Transfer individual files and folders between connected devices
+                through the ShareFlow interface.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M7 7h4v4H7zm6 0h4m-4 4h4M7 13h4v4H7zm6 4h4" />
+                </svg>
+              </div>
+              <h3>QR-based connection</h3>
+              <p>
+                Connect a mobile device by scanning the QR code generated by the
+                desktop application.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z" />
+                </svg>
+              </div>
+              <h3>Local-network transfers</h3>
+              <p>
+                Designed to transfer files directly across your local network
+                instead of uploading them to ShareFlow cloud storage.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </div>
+              <h3>Temporary sessions</h3>
+              <p>
+                Sessions are designed to disconnect automatically after their
+                configured one-hour duration.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path d="M5 3h14v18H5zM9 7h6m-6 4h6m-6 4h4" />
+                </svg>
+              </div>
+              <h3>Transfer management</h3>
+              <p>
+                Manage transfers using the available queue, progress, history
+                and session features.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path d="M12 3v18M3 12h18M5 5l14 14M19 5L5 19" />
+                </svg>
+              </div>
+              <h3>Simple workflow</h3>
+              <p>
+                A straightforward desktop-to-browser connection without
+                requiring a separate mobile application for the browser-based
+                workflow.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section how" id="how-it-works">
+        <div class="container">
+          <p class="section-label">Getting started</p>
+          <h2 class="section-heading">Three steps. That's it.</h2>
+          <p class="section-description">
+            The ShareFlow workflow is designed to keep device connections
+            straightforward.
+          </p>
+
+          <div class="steps">
+            <article class="step">
+              <div class="step-number">01 / INSTALL</div>
+              <h3>Install ShareFlow</h3>
+              <p>
+                Download and open the desktop version on your supported
+                computer.
+              </p>
+            </article>
+
+            <article class="step">
+              <div class="step-number">02 / CONNECT</div>
+              <h3>Scan the QR code</h3>
+              <p>
+                Connect your phone using its camera or QR scanner while both
+                devices are on the same local network.
+              </p>
+            </article>
+
+            <article class="step">
+              <div class="step-number">03 / TRANSFER</div>
+              <h3>Start sharing</h3>
+              <p>
+                Approve the connection on the computer and transfer files
+                through the browser interface.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOWNLOADS -->
+      <section class="section downloads" id="downloads">
+        <div class="container">
+          <div class="section-intro">
+            <p class="section-label">Get the application</p>
+            <h2 class="section-heading">Choose your platform.</h2>
+            <p class="section-description">
+              Download the appropriate ShareFlow build for your computer.
+            </p>
+          </div>
+
+          <div class="download-grid">
+            <!-- WINDOWS -->
+            <article class="download-card recommended">
+              <div class="platform-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M3 5.2 10.5 4v7H3zm8.5-1.35L21 2v9h-9.5zM3 12.5h7.5v7L3 18.3zm8.5 0H21v9l-9.5-1.85z"
+                  />
+                </svg>
+              </div>
+
+              <h3>Windows</h3>
+              <p class="platform-desc">
+                For Windows 10 and Windows 11, subject to build compatibility.
+              </p>
+
+              <a
+                class="btn btn-primary"
+                href="https://github.com/SanchitPhapale/shareflow/releases/latest/download/ShareFlow-Setup.exe"
+                download
+              >
+                Download for Windows →
+              </a>
+
+              <p class="download-meta">ShareFlow-Setup.exe</p>
+            </article>
+
+            <!-- APPLE SILICON -->
+            <article class="download-card">
+              <div class="platform-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M16.7 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.6.8-3.3.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.8-.4 6.9 1.2 9.2.8 1.1 1.7 2.3 2.8 2.2 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 2-1.1 2.8-2.2.9-1.3 1.2-2.6 1.2-2.7-.1 0-2.4-.9-2.4-3.8zM14.5 6.5c.6-.8 1-1.9.9-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-.9 2.8 1.1.1 2.2-.5 2.8-1.2z"
+                  />
+                </svg>
+              </div>
+
+              <h3>Mac · Apple Silicon</h3>
+              <p class="platform-desc">
+                For Apple M-series processors, including M1, M2, M3 and M4.
+              </p>
+
+              <a
+                class="btn btn-outline"
+                href="https://github.com/SanchitPhapale/shareflow/releases/latest/download/ShareFlow-mac-arm64.zip"
+                download
+              >
+                Download for Mac →
+              </a>
+
+              <p class="download-meta">ShareFlow-mac-arm64.zip</p>
+            </article>
+
+            <!-- INTEL MAC -->
+            <article class="download-card">
+              <div class="platform-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                >
+                  <rect x="3" y="3" width="18" height="14" rx="2" />
+                  <path d="M8 21h8m-4-4v4" />
+                  <path d="M9 8h6" />
+                </svg>
+              </div>
+
+              <h3>Mac · Intel</h3>
+              <p class="platform-desc">
+                For compatible Intel-based Mac computers.
+              </p>
+
+              <a
+                class="btn btn-outline"
+                href="https://github.com/SanchitPhapale/shareflow/releases/latest/download/ShareFlow-mac-x64.zip"
+                download
+              >
+                Download for Mac →
+              </a>
+
+              <p class="download-meta">ShareFlow-mac-x64.zip</p>
+            </article>
+          </div>
+
+          <div class="download-help">
+            <strong>Not sure which Mac you have?</strong>
+            <br />
+            Open the Apple menu and select About This Mac. If the processor
+            shows Apple M-series, select Apple Silicon. If it shows Intel,
+            select the Intel version.
+            <br /><br />
+            <strong>Installation note:</strong> The Mac downloads are ZIP
+            packages. Extract the archive and follow the included installation
+            instructions. Your operating system may show a security warning if
+            the application has not been signed and notarized.
+          </div>
+        </div>
+      </section>
+
+      <!-- PRIVACY -->
+      <section class="section privacy" id="privacy">
+        <div class="container privacy-content">
+          <div>
+            <p class="section-label">Privacy and connectivity</p>
+            <h2 class="section-heading">Your network. Your transfers.</h2>
+
+            <p class="section-description">
+              ShareFlow is designed around local device-to-device file
+              transfers. The website provides information and downloads; the
+              actual sharing session runs on the user's computer.
+            </p>
+          </div>
+
+          <div class="privacy-box">
+            <div class="privacy-point">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z" />
+              </svg>
+              <div>
+                <strong>No ShareFlow cloud file storage</strong>
+                <p>
+                  Files transferred through a local session are not stored in
+                  ShareFlow cloud storage.
+                </p>
+              </div>
+            </div>
+
+            <div class="privacy-point">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+              <div>
+                <strong>Temporary connections</strong>
+                <p>
+                  Sessions are designed to expire after the configured duration.
+                </p>
+              </div>
+            </div>
+
+            <div class="privacy-point">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M4 12h16M12 4v16" />
+              </svg>
+              <div>
+                <strong>Local network requirements</strong>
+                <p>
+                  Devices need a supported network connection. Use a network you
+                  trust.
+                </p>
+              </div>
+            </div>
+
+            <div class="privacy-point">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="m8 12 3 3 5-6" />
+              </svg>
+              <div>
+                <strong>Connection approval</strong>
+                <p>
+                  The desktop workflow includes approving a connected mobile
+                  device.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT DEVELOPER -->
+      <section class="section creator" id="about">
+        <div class="container">
+          <p class="section-label">Behind the project</p>
+          <h2 class="section-heading">Built by SanchitBuilds.com.</h2>
+
+          <div class="creator-card">
+            <div class="creator-avatar" aria-label="Sanchit Phapale initials">
+              SP
+            </div>
+
+            <div>
+              <h3>Sanchit Phapale</h3>
+              <div class="creator-role">Web Developer · Software Creator</div>
+
+              <p>
+                Sanchit Phapale is a web developer who builds websites,
+                applications and practical software projects. ShareFlow is one
+                of the projects developed under the SanchitBuilds.com name, with
+                a focus on making everyday technology useful and
+                straightforward.
+              </p>
+
+              <a
+                class="creator-link"
+                href="https://sanchitbuilds-com.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Explore SanchitBuilds.com →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="faq">
+        <div class="container">
+          <p class="section-label">Frequently asked questions</p>
+          <h2 class="section-heading">A few things to know.</h2>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                What is ShareFlow?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                ShareFlow is a file sharing application developed by Sanchit
+                Phapale under SanchitBuilds.com. It is designed to transfer
+                files between supported devices over a local network.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Does ShareFlow upload my files to cloud storage?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                No ShareFlow cloud file storage is used for the local transfer
+                workflow. File transfers are designed to take place through the
+                connection hosted by the desktop application.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Do I need to install an application on my phone?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                The supported mobile workflow uses a web browser. Scan the QR
+                code displayed by the desktop application to open the sharing
+                interface.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                How do I select the correct Mac download?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                Check About This Mac. Select Apple Silicon for Apple M-series
+                computers and Intel for Intel-based Mac computers.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Who developed ShareFlow?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                ShareFlow was developed by Sanchit Phapale and is published
+                under the SanchitBuilds.com brand.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Is ShareFlow available for free?
+                <span>+</span>
+              </button>
+              <div class="faq-answer">
+                The application downloads are provided free of charge through
+                the published GitHub releases. Check the release page for the
+                latest available versions.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#" class="brand">
+              <span class="brand-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 7h15l-4-4m4 4-4 4" />
+                  <path d="M20 17H5l4 4m-4-4 4-4" />
+                </svg>
+              </span>
+              <span>Share<span>Flow</span></span>
+            </a>
+
+            <p>
+              A practical file sharing application developed by Sanchit Phapale
+              under SanchitBuilds.com.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h4>Product</h4>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#privacy">Privacy</a>
+          </div>
+
+          <div class="footer-column">
+            <h4>Developer</h4>
+            <a
+              href="https://sanchitbuilds-com.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >SanchitBuilds.com</a
+            >
+            <a href="#about">About Sanchit</a>
+            <a
+              href="https://github.com/SanchitPhapale/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub Repository</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h4>Information</h4>
+            <a href="#faq">FAQ</a>
+            <a
+              href="https://github.com/SanchitPhapale/shareflow/releases"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Release history</a
+            >
+            <a href="#downloads">Get ShareFlow</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> ShareFlow. All rights reserved.</span>
+          <span
+            >Designed and maintained by
+            <a
+              href="https://sanchitbuilds-com.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >SanchitBuilds.com</a
+            ></span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Automatic copyright year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Mobile navigation
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", () => {
+        const open = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(open));
+      });
+
+      // Close mobile menu after navigation
+      document.querySelectorAll("#navLinks a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // FAQ accordion
+      document.querySelectorAll(".faq-question").forEach((button) => {
+        button.addEventListener("click", () => {
+          const item = button.closest(".faq-item");
+          const wasOpen = item.classList.contains("active");
+
+          document.querySelectorAll(".faq-item").forEach((other) => {
+            other.classList.remove("active");
+            other
+              .querySelector(".faq-question")
+              .setAttribute("aria-expanded", "false");
+            other.querySelector(".faq-question span").textContent = "+";
+          });
+
+          if (!wasOpen) {
+            item.classList.add("active");
+            button.setAttribute("aria-expanded", "true");
+            button.querySelector("span").textContent = "−";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
