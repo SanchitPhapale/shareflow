@@ -428,6 +428,379 @@
         color: var(--muted);
       }
 
+      /* ==========================================
+   SHAREFLOW ONLINE VERSION
+   DARK + GREEN THEME
+========================================== */
+
+      .online-version {
+        position: relative;
+        overflow: hidden;
+        padding: 90px 24px;
+        background: #101713;
+        color: #f1f5f2;
+      }
+
+      .online-container {
+        width: 100%;
+        max-width: 1160px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 0.9fr;
+        align-items: center;
+        gap: 70px;
+      }
+
+      /* LEFT CONTENT */
+
+      .online-content {
+        max-width: 540px;
+      }
+
+      .online-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        padding: 8px 13px;
+        border: 1px solid rgba(75, 210, 133, 0.22);
+        border-radius: 30px;
+        background: rgba(54, 179, 105, 0.09);
+        color: #65d995;
+        font-size: 11px;
+        font-weight: 750;
+        letter-spacing: 1px;
+      }
+
+      .online-status-dot {
+        width: 8px;
+        height: 8px;
+        display: inline-block;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #45d483;
+        box-shadow: 0 0 10px rgba(69, 212, 131, 0.45);
+      }
+
+      .online-content h2 {
+        margin: 22px 0 16px;
+        color: #f2f7f3;
+        font-size: clamp(32px, 4vw, 48px);
+        line-height: 1.15;
+        letter-spacing: -1.8px;
+        font-weight: 750;
+      }
+
+      .online-content h2 span {
+        color: #52d68a;
+      }
+
+      .online-description {
+        max-width: 510px;
+        margin: 0;
+        color: #a3b0a8;
+        font-size: 15px;
+        line-height: 1.85;
+      }
+
+      .online-features {
+        display: grid;
+        gap: 13px;
+        margin: 25px 0 30px;
+      }
+
+      .online-features > div {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        color: #d1dbd3;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      .online-check {
+        width: 21px;
+        height: 21px;
+        display: inline-flex;
+        flex-shrink: 0;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        background: rgba(69, 212, 131, 0.13);
+        color: #62df96;
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      /* BUTTONS */
+
+      .online-actions {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .online-primary-btn,
+      .online-secondary-btn {
+        min-height: 46px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        padding: 0 19px;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 650;
+        text-decoration: none;
+        cursor: pointer;
+        transition: 0.2s ease;
+      }
+
+      .online-primary-btn {
+        border: 1px solid #39c879;
+        background: #39c879;
+        color: #07150d;
+      }
+
+      .online-primary-btn:hover {
+        background: #52df91;
+        border-color: #52df91;
+        transform: translateY(-2px);
+      }
+
+      .online-secondary-btn {
+        border: 1px solid #34443a;
+        background: #17221b;
+        color: #d8e5dc;
+      }
+
+      .online-secondary-btn:hover {
+        border-color: #48ce83;
+        color: #63dd96;
+        background: #1c2b21;
+      }
+
+      .online-copy-message {
+        min-height: 18px;
+        margin: 10px 0 0;
+        color: #62df96;
+        font-size: 12px;
+      }
+
+      /* RIGHT SIDE PREVIEW */
+
+      .online-visual {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .online-browser {
+        width: 100%;
+        max-width: 440px;
+        overflow: hidden;
+        border: 1px solid #304137;
+        border-radius: 15px;
+        background: #151e18;
+        box-shadow: 0 24px 65px rgba(0, 0, 0, 0.3);
+        transform: rotate(0deg);
+        transition:
+          transform 0.3s ease,
+          border-color 0.3s ease;
+      }
+
+      .online-browser:hover {
+        transform: rotate(0deg) translateY(-4px);
+        border-color: #456b50;
+      }
+
+      .online-browser-header {
+        height: 46px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 0 16px;
+        border-bottom: 1px solid #2a382f;
+        background: #19231c;
+      }
+
+      .online-browser-dots {
+        display: flex;
+        gap: 5px;
+      }
+
+      .online-browser-dots span {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #526156;
+      }
+
+      .online-browser-address {
+        flex: 1;
+        padding: 6px 12px;
+        border: 1px solid #34443a;
+        border-radius: 5px;
+        background: #111a14;
+        color: #91a397;
+        font-size: 10px;
+        text-align: center;
+      }
+
+      .online-browser-body {
+        padding: 23px;
+      }
+
+      .online-brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+      }
+
+      .online-logo {
+        width: 40px;
+        height: 40px;
+        color: #42cf80;
+      }
+
+      .online-logo svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .online-brand strong,
+      .online-brand span {
+        display: block;
+      }
+
+      .online-brand strong {
+        color: #f0f6f1;
+        font-size: 15px;
+      }
+
+      .online-brand span {
+        margin-top: 3px;
+        color: #91a397;
+        font-size: 10px;
+      }
+
+      .online-preview-content {
+        margin: 28px 0;
+        padding: 30px 15px;
+        border: 1px solid #2d3d32;
+        border-radius: 11px;
+        background: #111a14;
+        text-align: center;
+      }
+
+      .online-preview-icon {
+        width: 62px;
+        height: 62px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 17px;
+        border-radius: 16px;
+        background: rgba(61, 196, 119, 0.12);
+        color: #56d98d;
+      }
+
+      .online-preview-icon svg {
+        width: 34px;
+        height: 34px;
+      }
+
+      .online-preview-content h3 {
+        margin: 0 0 9px;
+        color: #edf5ef;
+        font-size: 19px;
+        letter-spacing: -0.4px;
+      }
+
+      .online-preview-content p {
+        max-width: 260px;
+        margin: 0 auto;
+        color: #9baa9f;
+        font-size: 11px;
+        line-height: 1.7;
+      }
+
+      .online-preview-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+        padding: 11px 16px;
+        border-radius: 6px;
+        background: #39c879;
+        color: #07150d;
+        font-size: 11px;
+        font-weight: 650;
+      }
+
+      .online-preview-footer {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #91a397;
+        font-size: 10px;
+      }
+
+      /* RESPONSIVE */
+
+      @media (max-width: 850px) {
+        .online-container {
+          grid-template-columns: 1fr;
+          gap: 45px;
+        }
+
+        .online-content {
+          max-width: 650px;
+        }
+
+        .online-visual {
+          max-width: 480px;
+          margin: 0 auto;
+        }
+      }
+
+      @media (max-width: 550px) {
+        .online-version {
+          padding: 65px 19px;
+        }
+
+        .online-content h2 {
+          font-size: 35px;
+          letter-spacing: -1.2px;
+        }
+
+        .online-description {
+          font-size: 14px;
+        }
+
+        .online-actions {
+          align-items: stretch;
+          flex-direction: column;
+        }
+
+        .online-primary-btn,
+        .online-secondary-btn {
+          width: 100%;
+          box-sizing: border-box;
+        }
+
+        .online-browser-body {
+          padding: 17px;
+        }
+
+        .online-preview-content {
+          padding: 25px 12px;
+        }
+      }
+
       /* PRODUCT VISUAL */
 
       .product-visual {
@@ -1049,7 +1422,7 @@
         .menu-toggle svg {
           width: 25px;
           height: 25px;
-          margin-left:130px;
+          margin-left: 130px;
         }
 
         .nav-links {
@@ -1309,6 +1682,169 @@
           </div>
         </div>
       </section>
+
+      <!-- SHAREFLOW ONLINE VERSION -->
+      <section class="online-version" id="online-version">
+        <div class="online-container">
+          <div class="online-content">
+            <div class="online-label">
+              <span class="online-status-dot"></span>
+              AVAILABLE ONLINE
+            </div>
+
+            <h2>
+              ShareFlow is also
+              <span>available online.</span>
+            </h2>
+
+            <p class="online-description">
+              Don't want to install the desktop application? Use ShareFlow
+              directly from your browser. Open the online version and transfer
+              files through a simple, convenient web experience.
+            </p>
+
+            <div class="online-features">
+              <div>
+                <span class="online-check">✓</span>
+                No desktop installation required
+              </div>
+
+              <div>
+                <span class="online-check">✓</span>
+                Access directly through your browser
+              </div>
+
+              <div>
+                <span class="online-check">✓</span>
+                Simple and convenient interface
+              </div>
+            </div>
+
+            <div class="online-actions">
+              <a
+                href="https://shareflow-7w2i.onrender.com/"
+                class="online-primary-btn"
+                id="onlineVisitBtn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open ShareFlow Online
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <button
+                type="button"
+                class="online-secondary-btn"
+                id="onlineCopyBtn"
+              >
+                Copy website link
+              </button>
+            </div>
+
+            <p
+              class="online-copy-message"
+              id="onlineCopyMessage"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <div class="online-visual">
+            <div class="online-browser">
+              <div class="online-browser-header">
+                <div class="online-browser-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="online-browser-address">ShareFlow Online</div>
+              </div>
+
+              <div class="online-browser-body">
+                <div class="online-brand">
+                  <div class="online-logo">
+                    <svg
+                      viewBox="0 0 48 48"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        width="48"
+                        height="48"
+                        rx="13"
+                        fill="currentColor"
+                      />
+                      <path
+                        d="M14 17h20M14 17l6-6M14 17l6 6"
+                        stroke="white"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        fill="none"
+                      />
+                      <path
+                        d="M34 31H14m20 0-6-6m6 6-6 6"
+                        stroke="white"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        fill="none"
+                      />
+                    </svg>
+                  </div>
+
+                  <div>
+                    <strong>ShareFlow</strong>
+                    <span>Online version</span>
+                  </div>
+                </div>
+
+                <div class="online-preview-content">
+                  <div class="online-preview-icon">
+                    <svg
+                      viewBox="0 0 48 48"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M24 5v25m0 0 9-9m-9 9-9-9"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M9 31v8a3 3 0 0 0 3 3h24a3 3 0 0 0 3-3v-8"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+
+                  <h3>Transfer files simply.</h3>
+
+                  <p>
+                    Open ShareFlow Online and get started from your browser.
+                  </p>
+
+                  <div class="online-preview-button">
+                    Open web application
+                    <span>↗</span>
+                  </div>
+                </div>
+
+                <div class="online-preview-footer">
+                  <span class="online-status-dot"></span>
+                  ShareFlow Online
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END SHAREFLOW ONLINE VERSION -->
 
       <!-- INFORMATION STRIP -->
       <section class="trust-strip">
@@ -1901,7 +2437,7 @@
             <a
               href="https://github.com/SanchitPhapale/shareflow/"
               target="_blank"
-              rel="noopener noreferrer"  
+              rel="noopener noreferrer"
               >GitHub Repository</a
             >
           </div>
@@ -1976,6 +2512,36 @@
           }
         });
       });
+
+      /* ==========================================
+   SHAREFLOW ONLINE VERSION
+========================================== */
+
+      const onlineVisitBtn = document.getElementById("onlineVisitBtn");
+      const onlineCopyBtn = document.getElementById("onlineCopyBtn");
+      const onlineCopyMessage = document.getElementById("onlineCopyMessage");
+
+      if (onlineVisitBtn && onlineCopyBtn && onlineCopyMessage) {
+        onlineCopyBtn.addEventListener("click", async () => {
+          const websiteURL = onlineVisitBtn.href;
+
+          try {
+            await navigator.clipboard.writeText(websiteURL);
+
+            onlineCopyMessage.textContent = "Website link copied successfully!";
+
+            onlineCopyBtn.textContent = "Copied!";
+
+            setTimeout(() => {
+              onlineCopyBtn.textContent = "Copy website link";
+              onlineCopyMessage.textContent = "";
+            }, 2500);
+          } catch (error) {
+            onlineCopyMessage.textContent =
+              "Unable to copy automatically. Please copy the website address manually.";
+          }
+        });
+      }
     </script>
   </body>
 </html>
